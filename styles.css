@@ -1,7 +1,7 @@
 body {
   margin: 0;
   background-color: #020629;
-  color: white;
+  color: #ffffff;
   font-family: Arial, sans-serif;
 }
 
@@ -11,12 +11,12 @@ body {
   padding: 30px;
 }
 
-header{
+header {
   padding: 30px;
 }
 
 h1 {
-  color: white ;
+  color: #ffffff;
   font-size: 42px;
   text-align: center;
   margin-bottom: 25px;
@@ -25,7 +25,8 @@ h1 {
 .filtros {
   display: flex;
   justify-content: center;
-  gap: 20px;
+  align-items: center;
+  gap: 15px;
   margin-bottom: 20px;
 }
 
@@ -34,25 +35,26 @@ h1 {
   padding: 15px;
   border-radius: 10px;
   border: 1px solid #444;
-  background: #78b9ee ;
+  background: #a6d7ff;
   color: white;
   font-size: 16px;
 }
 
 #busqueda {
+  width: 350px;
   flex: 1;
 }
 
 #contador {
   margin: 0 30px 20px;
-  color: #ccc;
+  color: #cccccc;
   text-align: center;
   margin-bottom: 20px;
 }
 
 .grilla {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.5rem;
 }
 
@@ -64,17 +66,17 @@ h1 {
 
 #grilla {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
   padding: 20px;
 }
 
 .card {
-  background: #0b1149;
+  background: #060d49;
   border-radius: 15px;
   overflow: hidden;
   box-shadow: 0 5px 15px;
-  transition: transform .3s;
+  transition: transform 0.3s;
 }
 
 .card:hover {
@@ -105,7 +107,7 @@ card h2 {
 }
 
 card p {
-  color:#477dbb;
+  color: #676aff;
   line-height: 1.5px;
 }
 
@@ -119,7 +121,7 @@ card p {
 
 button {
   padding: 12px 20px;
-  background: #1223b8;
+  background: #3c49be;
   color: white;
   border: none;
   border-radius: 8px;
@@ -128,5 +130,9 @@ button {
 }
 
 button:hover {
-  background: #ff1a66;
+  background: #f3276b;
+}
+
+#btnBuscar #limpiar {
+  padding: 10px 20px;
 }
